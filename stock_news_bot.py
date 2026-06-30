@@ -42,7 +42,7 @@ def fetch_and_summarize(max_retries=3):
     payload = {
         "contents": [{"parts": [{"text": prompt}]}],
         "tools": [{"google_search": {}}],
-        "generationConfig": {"maxOutputTokens": 2000, "temperature": 0.3}
+        "generationConfig": {"maxOutputTokens": 3000, "temperature": 0.3}
     }
     
     for attempt in range(1, max_retries + 1):
